@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:weightSum="2"
+    android:background="#000">
+<!--    WELCOME NAME -->
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Welcome name"
+        android:textSize="17sp"
+        android:textColor="#780010"
+        android:textStyle="bold"
+        android:fontFamily="casual"
+        android:id="@+id/welcomeText"/>
+    <Button
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:layout_weight="1"
+        android:id="@+id/logoutBtn"
+        android:backgroundTint="#d01543"
+        android:textColor="#FFF"/>
+
+</LinearLayout>
